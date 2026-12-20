@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=AI%2FML+Enthusiast+%F0%9F%A4%96;Data+Science+Explorer+%F0%9F%93%8A;Python+Developer+%F0%9F%90%8D;Generative+AI+%26+MCP+Developer+%E2%9A%A1;Building+Intelligent+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
-<!-- Social Badges -->
+<!-- Social Badges & Live Profile Views -->
 <p align="center">
   <a href="https://github.com/svg185">
     <img src="https://img.shields.io/badge/GitHub-svg185-181717?style=for-the-badge&logo=github" alt="GitHub" />
@@ -19,6 +19,7 @@
   <a href="mailto:kumarkartik2146@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=svg185&label=Profile%20Views&color=00D9FF&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
@@ -97,8 +98,19 @@ Hi! I'm **Kartik Kumar**, a passionate Artificial Intelligence and Data Science 
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 📊 GitHub Statistics
+## 📊 Dynamic GitHub Dashboard
 
+<!-- Profile Summary Dashboard -->
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=svg185&theme=tokyonight" width="95%" alt="Profile Summary" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=svg185&theme=tokyonight" width="47%" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=svg185&theme=tokyonight" width="47%" alt="Most Commit Language" />
+</p>
+
+<!-- Stats & Streak -->
 <p align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=svg185&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=svg185&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
@@ -108,8 +120,14 @@ Hi! I'm **Kartik Kumar**, a passionate Artificial Intelligence and Data Science 
   <img src="https://streak-stats.demolab.com?user=svg185&theme=tokyonight&hide_border=true" width="65%" alt="GitHub Streak" />
 </p>
 
+<!-- Live Contribution Activity Graph -->
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=svg185&theme=tokyo-night&hide_border=true" width="95%" alt="Contribution Graph" />
+</p>
+
+<!-- GitHub Trophies -->
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=svg185&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="95%" alt="GitHub Trophies" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
